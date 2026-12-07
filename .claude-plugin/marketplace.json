@@ -1,0 +1,52 @@
+{
+  "name": "eman-builds-ai",
+  "description": "Directing and content skills for Claude Code by Eman Builds AI",
+  "owner": {
+    "name": "Eman Builds AI",
+    "url": "https://github.com/emanbuildsai"
+  },
+  "plugins": [
+    {
+      "name": "video-director",
+      "source": "./skills/hyperframes-video-director",
+      "description": "Direct a HyperFrames motion film from scattered inputs to a verified MP4, with your approval at every gate",
+      "keywords": [
+        "video",
+        "hyperframes",
+        "motion",
+        "directing"
+      ]
+    },
+    {
+      "name": "shot-director",
+      "source": "./skills/cinematic-shot-director",
+      "description": "Direct multi-shot cinematic AI video like a film crew: locked characters and locations, chosen camera moves, one approved shot at a time",
+      "keywords": [
+        "video",
+        "ai-video",
+        "cinematic",
+        "higgsfield"
+      ]
+    },
+    {
+      "name": "content-capture",
+      "source": "./skills/content-capture",
+      "description": "Notice moments in real work worth a video and save each as one content card, with a strict would-a-viewer-ask-this bar",
+      "keywords": [
+        "content",
+        "creator",
+        "youtube"
+      ]
+    },
+    {
+      "name": "brandcrew-interview",
+      "source": "./skills/brandcrew-interview",
+      "description": "Configure a BrandCrew install by interview: voice, niche, audience, boundaries and your real stories. Install with --scope project inside a BrandCrew clone",
+      "keywords": [
+        "marketing",
+        "brand",
+        "brandcrew"
+      ]
+    }
+  ]
+}

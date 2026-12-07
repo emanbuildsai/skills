@@ -1,0 +1,32 @@
+{
+  "skill": "brandcrew-interview",
+  "mode": "full",
+  "status": "in_progress",
+  "started_at": "",
+  "updated_at": "",
+  "current": { "block": 1, "question": "V1" },
+  "blocks": {
+    "1_voice":      { "status": "pending", "read_back_confirmed": false, "calibration_rounds": 0 },
+    "2_expertise":  { "status": "pending", "read_back_confirmed": false },
+    "3_topics":     { "status": "pending", "read_back_confirmed": false },
+    "4_audience":   { "status": "pending", "read_back_confirmed": false },
+    "5_boundaries": { "status": "pending", "read_back_confirmed": false },
+    "6_stories":    { "status": "pending", "read_back_confirmed": false }
+  },
+  "answers": [
+    {
+      "question": "V2",
+      "answer": "",
+      "owner_phrases": [],
+      "fills": ["config/voice.md#Tone"],
+      "follow_ups": 0
+    }
+  ],
+  "ip_rows_staged": 0,
+  "ip_rows_inserted": 0,
+  "never_use_words": [],
+  "files_written": [],
+  "open_gaps": [
+    { "field": "", "reason": "owner unsure | no example given | skipped" }
+  ]
+}
