@@ -42,7 +42,7 @@ outside the box, best practices without specifics, robust, seamless, empower, tr
 conclusion", opening with "I", closing with "What do you think?". Owners extend it through the
 interview (block 1) with their agreement.
 
-## Calibration check (package design)
+## Calibration check (proposed, not in BrandCrew yet)
 
 Run after any change to `config/voice.md` or the rubric, and whenever the Director flags drift:
 

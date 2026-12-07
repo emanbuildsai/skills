@@ -10,10 +10,11 @@ session into a content-planning session.
 
 ## Two modes
 
-1. **Automatic.** Watch quietly during normal work. Save only what passes the bar below.
+1. **Automatic.** Watch quietly during normal work. Save only what passes the bar below. Needs one
+   standing line in the project's `CLAUDE.md` / `AGENTS.md` (see `references/lifecycle.md`).
 2. **Manual.** When the user asks to save something, save it. No debate about strength. The only
    exception is a card that would store credentials or private customer data: say so in one line
-   and save a sanitised version.
+   and save a sanitized version.
 
 ## The bar (automatic mode)
 
@@ -39,7 +40,6 @@ not qualify. What passes and what does not, with the history behind the bar:
 ## Limits
 
 Do not:
-
 
 - Decide the hook, format, length, caption or shot list at capture time.
 - Start production because a card exists. Cards are inert state, not jobs.

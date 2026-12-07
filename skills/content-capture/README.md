@@ -40,7 +40,9 @@ cards. In other projects keep only the one-paragraph pointer from
 
 ## Use
 
-- Once the skill is loaded it watches for qualifying moments while you work.
+- For automatic capture, add one line to your project's `CLAUDE.md` / `AGENTS.md` (the line is in
+  [`references/lifecycle.md`](references/lifecycle.md#automatic-mode-and-other-projects)); then it
+  watches for qualifying moments while you work.
 - Say "save this as content", "this could be a video" or "catch this" to force a save.
 - Cards move through `captured -> ready -> posted | dropped`. A card is state, not a job: nothing is
   produced, rendered or posted because a card exists.

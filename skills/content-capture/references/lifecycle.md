@@ -20,27 +20,31 @@ content/items/
 Format: a short namespace prefix, a four-digit sequence, then a readable slug, for example
 `CRTR-0012-quiet-agent-drift.md`.
 
-- Before writing, check every ID already used across `content/items/` and the release tracker, then
-  take the next unused number. Never allocate from memory.
+- Before writing, check every ID already used across `content/items/` (and your release
+  tracker, if you keep one), then take the next unused number. Pick one short prefix for your
+  channel (for example your initials) and keep it. Never allocate from memory.
 - If another writer took it first, retry with the next number. Never overwrite or renumber a card.
 - No dates in IDs or filenames. The capture time lives in the card.
 - A distinct short cut from a parent video takes `-S01`, `-S02`. A separate idea gets its own number.
 - Older IDs in other formats stay as they are.
 
-## Releases and the session log
+## Optional: release tracker and session log
+
+Not required by the skill; useful once you publish regularly.
 
 - A one-line-per-video **release tracker** records ID, description, format, intended account,
   approval and publishing status, and the real URL when it exists. An approved cut is not a
   published cut.
 - One **session log** keeps the current handoff and the latest three sessions, updated in place.
 
-## Working across projects
+## Automatic mode and other projects
 
-The canonical rules live in one repo. Every other Claude Project keeps only this pointer:
+A skill only loads when a request matches it, so automatic capture needs one standing line. Add
+this to the `CLAUDE.md` (Claude Code) or `AGENTS.md` (Codex) of every project where you want it,
+with the real path to your cards repo:
 
-> This project participates in the creator's central content-capture system. When a qualifying
-> opportunity occurs, or the creator explicitly asks to save something as content, follow the
-> canonical capture rules in the content repo and create or update the card there. Do not keep a
+> Use the content-capture skill. When a moment passes its viewer bar, or I ask to save something as
+> content, create or update the card in `<path to your cards repo>/content/items/`. Do not keep a
 > local copy of the rules.
 
 A project that can read the rule but cannot write to the repo says so in one line and returns the

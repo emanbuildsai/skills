@@ -5,7 +5,7 @@
 ## Why
 
 An editor's level meter shows **peaks**, not loudness. A project that sounds loud while editing can
-export far below what platforms play back at. On the channel this package comes from, finals that
+export far below what platforms play back at. On the channel this skill was built for, finals that
 were never measured came out at -32 LUFS and -24.3 LUFS, and one that sounded loud in After Effects
 exported at -18.1 LUFS. Platforms aim for about -14 LUFS, so those videos played quietly next to
 everything around them.
@@ -38,5 +38,5 @@ Read `I:` (integrated loudness, LUFS) and `LRA` from the summary.
 
 ## Record it
 
-Write the measured value on the content card's packaging checklist and in your release tracker.
+Write the measured value on the content card's packaging checklist (and in your release tracker, if you keep one).
 A final that was not measured is not finished.

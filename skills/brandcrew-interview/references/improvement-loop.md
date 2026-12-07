@@ -70,9 +70,10 @@ Precedence: explicit owner direction outranks the Director's own inference.
 - **Edit notes.** A free-text reply to a draft logs the note, sets the draft back to `draft`, and
   launches the writer.
 
-## 5. Package design: closing the gaps
+## 5. Proposed additions (not in BrandCrew yet)
 
-The repo stores the inputs for these steps but does not yet wire them. Specified here:
+These are proposals, not features. The repo stores the inputs for these steps but does not wire
+them, and this skill does not add them. Specified here for anyone who wants to build them:
 
 **5.1 Rewrites read their notes.** When the writer runs and the newest draft has `status = draft`
 with `edit_notes` set, the runner injects the existing draft text and the notes as a hard
@@ -102,6 +103,6 @@ rather than re-parsed each week.
 
 - The Director never edits agent `SKILL.md` files, `.env`, or the quality threshold.
 - Rules accumulate; nothing learned from the owner is deleted by an agent.
-- Every change is visible: Telegram summary each week, and (package design) the direction log.
+- Every change is visible: Telegram summary each week, and (proposed) the direction log.
 - Humans stay at three points: ideas, draft, image. The loop tunes what reaches them, not whether
   they decide.

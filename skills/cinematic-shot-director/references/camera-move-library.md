@@ -38,7 +38,7 @@ Default bans for physically grounded shots: no drone movement, no teleporting, n
 - **Lands:** subject pulling away toward a vanishing point.
 - **Prompt clause:** "Low rear three-quarter tracking view, already carrying the increased speed. Red tail light reflects across damp asphalt. The rider pulls away toward the hazy curve."
 - **Watch for:** frame doubling after a cut (see cadence lock), the vehicle changing design.
-- **Evidence:** Proven as the second angle of After Hours Shot 01 (choreography accepted, cadence defect). A separate rear clip exists in the After Hours folder.
+- **Evidence:** Proven as the second angle of After Hours Shot 01 (choreography accepted, cadence defect).
 
 ### 4. First-person lift (POV)
 - **Reveals:** the product entering the character's view.
@@ -85,7 +85,7 @@ Default bans for physically grounded shots: no drone movement, no teleporting, n
 ### 11. Lateral truck with foreground occlusion
 - **Reveals:** depth and a voyeur's view; foreground posts or figures slide past.
 - **Prompt clause:** "Camera trucks sideways; dark foreground elements pass close to the lens with strong parallax."
-- **Evidence:** Vocabulary, studied from a third-party motion reference in the After Hours reference folder (principle only).
+- **Evidence:** Vocabulary, studied from a third-party motion reference (principle only).
 
 ### 12. Over-the-shoulder to reverse
 - **Reveals:** the other side of a look; joins two characters or a character and a place.

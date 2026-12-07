@@ -1,6 +1,7 @@
 # Architecture
 
-Everything here is in the public repo unless marked **package design**. Paths are repo paths.
+Everything here is in the public repo unless marked **package design** (proposed, not built in
+BrandCrew yet). Paths are repo paths.
 
 ## Shape
 
@@ -62,7 +63,7 @@ skipped while they still say PLACEHOLDER.
 The writer's runner pulls the approved idea and the last five hooks from the database **before**
 Claude starts, and injects them as hard constraints. That stops topic drift and repeats.
 
-## One-off research team
+## Part-time research team
 
 Four part-time agents run once, in separate sessions, after the niche is defined
 (`agents/part-time/HOW_TO_RUN.md`): creator research -> `config/watchlist.md`; cross-market

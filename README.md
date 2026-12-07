@@ -6,7 +6,7 @@ anything expensive happens.
 
 | Skill | Use it for | Needs | Install name (Claude Code) |
 |---|---|---|---|
-| [`hyperframes-video-director`](skills/hyperframes-video-director/) | Directing a HyperFrames motion film: stills approved before any animation, then a short pilot, then a verified MP4 | HyperFrames CLI, Node, FFmpeg | `video-director` |
+| [`hyperframes-video-director`](skills/hyperframes-video-director/) | Directing a HyperFrames motion film: stills approved before any animation, then a short pilot, then a verified MP4 | HyperFrames CLI and skills, Node, FFmpeg, a headless browser | `video-director` |
 | [`cinematic-shot-director`](skills/cinematic-shot-director/) | Multi-shot AI video where the same character and the same place must hold across shots | An image-to-video tool you run (e.g. Higgsfield) | `shot-director` |
 | [`content-capture`](skills/content-capture/) | Saving moments from real work as content cards, only when a real viewer would ask | A repo for the cards | `content-capture` |
 | [`brandcrew-interview`](skills/brandcrew-interview/) | Configuring a [BrandCrew](https://github.com/emanbuildsai/brandcrew) marketing team by interview. **Use inside a BrandCrew clone only** | A BrandCrew clone | `brandcrew-interview` |
@@ -36,7 +36,8 @@ In a Claude Code session, add this repo as a marketplace once, then install what
 /plugin install video-director@eman-builds-ai
 ```
 
-Swap `video-director` for any install name in the table. From a terminal it is one step
+Swap `video-director` for any install name in the table, except `brandcrew-interview`, which
+installs into a BrandCrew clone only (see below). From a terminal it is one step
 (Claude Code v2.1.292 or later):
 
 ```bash

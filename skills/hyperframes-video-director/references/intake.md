@@ -49,5 +49,5 @@ Fill low-risk gaps with a labelled default ("Proposed: 30 s, 16:9, silent master
 
 - A locked display face was missing on the build machine. The owner approved fetching the free OFL font from its official repository; it was stored with its licence in the project.
 - Asset filenames in an older spec no longer matched files on disk. The on-disk manifest won; the mismatch was logged.
-- A product UI was captured read-only from a local build; real data (agent names, real search results) was used, and fixture banners were excluded.
+- A product UI was captured read-only from a local build; real product data was used, and fixture banners were excluded.
 - A reference clip with unknown rights was trialled in an isolated copy, then dropped when the owner rejected it. Unverified rights never enter a deliverable.

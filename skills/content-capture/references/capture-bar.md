@@ -1,7 +1,6 @@
 # The capture bar
 
-Copied and cleaned from the channel's capture rule. Applies to **automatic** capture only; a manual
-"save this" always saves.
+Applies to **automatic** capture only; a manual "save this" always saves.
 
 ## The question
 
@@ -10,12 +9,11 @@ Copied and cleaned from the channel's capture rule. Applies to **automatic** cap
 
 ## Why the bar is this strict
 
-The first version of the system saved automatically on a looser rule ("a useful lesson"). It filled
-the backlog with 12 cards the owner then cleared out in one go: developer internals (tests, content
-hashes, a rulebook drift), privacy and email-sending edge cases, and plumbing for the content system
-itself. In his words they were "not even worth having logged and saved." The bar was raised to the
-viewer question above. If a candidate would not survive the channel's concept gate, it is not saved
-automatically.
+An earlier version saved automatically on a looser rule ("a useful lesson"). The backlog filled
+with cards nobody would ever film: developer internals (tests, content hashes, rule drift), privacy
+and email-sending edge cases, and plumbing for the capture system itself. All of them were later
+deleted in one go. So the bar is the viewer question above, and anything that would not make a video
+worth watching is not saved automatically.
 
 ## Qualifies: business and system signals
 

@@ -37,7 +37,7 @@ they exist. A second real occurrence of the same lesson goes here on the existin
 
 ## Privacy and proof
 
-One row per screen or artefact with a level: show directly, show selected, sanitise, recreate, do not
+One row per screen or artefact with a level: show directly, show selected, sanitize, recreate, do not
 show. List the claims to check before saying them out loud.
 
 ## Related

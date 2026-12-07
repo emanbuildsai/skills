@@ -33,7 +33,7 @@ REFERENCE HIERARCHY
 
 IDENTITY AND PERFORMANCE
 [locks from the bible: face, markers, wardrobe]
-[eyeline, expression, intention; what he is NOT doing]
+[eyeline, expression, intention; what they are NOT doing]
 
 CAMERA AND COMPOSITION
 [rig and position, lens intention, height, distance]

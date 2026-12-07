@@ -22,7 +22,7 @@ This skill fixes that with structure rather than longer prompts:
 - **Fit one readable action arc into five seconds,** beat by beat.
 - **Review the actual file** with a rubric, including frame cadence, and log every run.
 
-It is distilled from two real productions (see `examples/`) and the prompting playbooks they produced.
+It is distilled from two real productions (see `examples/`).
 
 ## Install
 

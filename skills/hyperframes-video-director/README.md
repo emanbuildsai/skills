@@ -32,7 +32,7 @@ Every step writes to files: a lowercase `frame.md` design spec, a storyboard, an
 
 ## What it demonstrates
 
-- **Context engineering and progressive disclosure.** `SKILL.md` is the short procedure. Gates, intake, spec format, motion craft, QA, sound, revisions and A/B rules load only when that stage needs them.
+- **Context engineering and progressive disclosure.** `SKILL.md` is the short procedure. Gates, intake, spec format, motion craft, QA, sound and revisions load only when that stage needs them.
 - **SOPs as code.** The method is files and templates, not tribal knowledge. Any agent can pick it up mid-film.
 - **State tracking and run logs.** One ledger per film: gate state, the owner's exact words, what each approval covers, rebuild commands, file hashes.
 - **Human-in-the-loop gates.** Four explicit approvals. Silence is not approval; "good, move on" approves the section shown.

@@ -27,7 +27,7 @@ State file: `owner_phrases: ["tell them the number that changed and what we did 
 
 > Here's what I heard. Tone: direct, numbers first, no motivational language. Perspective:
 > operator who ran the experiment. Point of view: activation over acquisition. Never use: "add
-> value", "game-changer". Signature: "here's the number that moved". Right?
+> value", "game-changer". Signature: "tell them the number that changed and what we did about it". Right?
 > **A.** Yes, but I do use "game-changer" ironically sometimes.
 
 Corrected before writing: "game-changer" moves from never-use to a note under Your Humor Style.

@@ -18,7 +18,8 @@ Opening the repo in Claude Code and saying "help me set this up" walks through t
    and Playwright, and creates the `brandcrew` user. From here on, `su - brandcrew`. Claude Code
    will not run unattended as root, so cron jobs under root fail silently.
 3. **Environment.** `cp .env.example .env` and fill in `ANTHROPIC_API_KEY`, `SUPABASE_URL`,
-   `SUPABASE_SECRET_KEY`, `TELEGRAM_BOT_TOKEN`, `APPROVED_TELEGRAM_IDS`, `PROJECT_DIR`. Each
+   `SUPABASE_SECRET_KEY`, `TELEGRAM_BOT_TOKEN`, `APPROVED_TELEGRAM_IDS`, `PROJECT_DIR`, and
+   optionally `GITHUB_PAT` (only for the snapshot script that commits VPS outputs). Each
    variable is explained in the example file. `.env` is git-ignored; never commit or share it.
 4. **Database.** Paste `supabase/schema.sql` into the Supabase SQL editor and run it.
 5. **Bot.** `cd telegram && pip install -r requirements.txt`, then start `bot.py` in the
@@ -37,7 +38,7 @@ The crew now runs on the shipped B2B SaaS example.
 2. **Research team, once.** Four sessions from `agents/part-time/HOW_TO_RUN.md`: creators,
    cross-market formats, performance analysis, then the lead agent. Re-run when the niche shifts
    or performance drops.
-3. **Brand.** Colours and fonts in `templates/themes/default.json`; design rules in
+3. **Brand.** Colours and fonts in the clone's `templates/themes/default.json`; design rules in
    `rules/brand-guidelines.md`. Test a render:
    `python3 scripts/render_template.py --template editorial_data_card --test`.
 4. **Schedule.** Timezone, days, times and volumes in `config/schedule.md`; re-run

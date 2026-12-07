@@ -12,7 +12,7 @@
 
 | | |
 |---|---|
-| Claude Project | |
+| Project / workspace | |
 | Business/Project | |
 | Repo | |
 | Source files / prompt / output / URL | |

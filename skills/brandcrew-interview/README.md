@@ -13,9 +13,9 @@ line of direction you give is logged, read by a Marketing Director agent, and wr
 the files the other agents load on their next run. The system gets its instructions from files,
 and those files change with use.
 
-Source: the public MIT repo [github.com/emanbuildsai/brandcrew](https://github.com/emanbuildsai/brandcrew). This folder is the package
-around it: the pitch, the architecture, the interview skill that configures it, the
-improvement-loop spec, and the setup steps. It does not copy the repo.
+Source: the public MIT repo [github.com/emanbuildsai/brandcrew](https://github.com/emanbuildsai/brandcrew). This skill sits
+alongside it: the interview that configures it, plus notes on the architecture, the improvement
+loop and setup. It does not copy the repo.
 
 ---
 
@@ -108,7 +108,7 @@ brandcrew-interview/
    the interview, shows you every change before writing it, and writes `config/voice.md`,
    `config/niche.md`, `config/audience.md`, `rules/content-boundaries.md` and the expertise
    library.
-4. Run the one-off research team, then let the weekly cycle start.
+4. Run the part-time research team, then let the weekly cycle start.
 
 ## Needs
 
@@ -128,9 +128,10 @@ feedback logging, the Marketing Director's weekly write-back to `performance-pat
 `rules/brand-guidelines.md`, the HTML template renderer, the database schema including the
 `ip_library` table, and the dashboard.
 
-Added here as package design: the full interview skill (the repo offers an ad-hoc interview and
-reserves an `ip_extractor` slot, but ships no interview agent), the edit-notes-into-rewrite step,
-the direction log, and the voice-refresh trigger. Each is marked in the references.
+Added by this skill: the full interview (the repo offers an ad-hoc interview and reserves an
+`ip_extractor` slot, but ships no interview agent) and the direction log it writes. Proposed only,
+not built in BrandCrew yet: the edit-notes-into-rewrite step and the voice-refresh trigger. Each is
+marked in the references.
 
 ## Licence
 

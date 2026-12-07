@@ -64,7 +64,7 @@ Every revision is LOCK / CHANGE / DO NOT / CHECK. Experiments happen in a copy o
 | `production-record.md` | State block + gate ledger + rebuild commands + hashes. The single source of truth for status |
 | `video-brand-profile.md` | Only when the brand sources are scattered or thin |
 
-Templates for all of them: `templates/`. Worked runs: `examples/`.
+Templates for all of them: `templates/`. Worked run: `examples/`.
 
 ## Limits
 

@@ -1,6 +1,6 @@
 # Gates: the approval contract
 
-Six states, five owner decisions. A gate is passed only by the owner's explicit words about the thing actually shown. Log the words verbatim in `production-record.md`.
+Six states, four owner approvals. A gate is passed only by the owner's explicit words about the thing actually shown. Log the words verbatim in `production-record.md`.
 
 ```
 intake -> brief_approved -> styleframes_approved -> pilot_approved -> preview_approved -> delivered
@@ -10,7 +10,7 @@ intake -> brief_approved -> styleframes_approved -> pilot_approved -> preview_ap
 
 | | |
 |---|---|
-| Entry | A concrete film was selected or explicitly requested. An idea card or an inspiration link is not a start signal. |
+| Entry | A concrete film was selected or explicitly requested. A saved idea or an inspiration link is not a start signal. |
 | Do | Collect inputs (`intake.md`), mark each as verified / proposed / missing, ask only for gaps that change the outcome. |
 | Show | A one-screen summary: what you have, what you assume, the 1-2 questions that block the brief. |
 | Exit | Enough to write a brief. No approval needed. |

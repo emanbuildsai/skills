@@ -6,7 +6,7 @@ description: >
   frameworks and opinions. Writes config/voice.md, config/niche.md, config/audience.md,
   rules/content-boundaries.md and ip_library rows, always after showing the owner the change.
   Use when someone says "set up BrandCrew", "interview me", "configure this for my niche",
-  "this doesn't sound like me", or when the Marketing Director recommends a voice refresh.
+  or "this doesn't sound like me".
   Not for writing posts, scoring drafts or running the weekly pipeline.
 allowed-tools: Read, Write, Edit, Bash
 ---
@@ -29,8 +29,9 @@ the interview is the single biggest lever on output quality. Generic config give
 4. Ask which mode the owner wants:
    - **Full**: all six blocks. First setup.
    - **Voice only**: blocks 1 and 6. "It doesn't sound like me."
-   - **Refresh**: one named block. Triggered by the owner or by the Marketing Director's
-     voice-refresh note (see `references/improvement-loop.md`).
+   - **Refresh**: one named block. Triggered by the owner, for example when
+     drafts drift from their voice. (An automatic voice-refresh signal from the Marketing
+     Director is a proposed BrandCrew addition, not built yet: `references/improvement-loop.md`.)
 
 ## Rules
 
@@ -67,7 +68,8 @@ Field-by-field mapping: `references/config-map.md`.
    Turn every "no" into a concrete edit to `voice.md`, then ask again. Stop after two rounds and
    log what is still off.
 4. **Database gate.** Show the `ip_library` rows before inserting. Insert with the credentials in
-   `.env`; never print them. If the database is not set up yet, leave the rows in
+   `.env` (Supabase REST: `POST $SUPABASE_URL/rest/v1/ip_library` with the secret key as
+   `apikey` and bearer token); never print them. If the database is not set up yet, leave the rows in
    `config/ip-library-seed.jsonl` and say so.
 
 ## Finish

@@ -11,7 +11,7 @@ Copy: LINK UP. / YOUR PEOPLE. / MAKE MOVES TOGETHER. / HYPE. A three-colour pale
 The build started from a structured handoff: execution brief, beat map, UI spec, motion QA sheet with ease starting values, and a deterministic authoring contract.
 
 - Six key hold states snapshotted before motion; two fixes.
-- A 2.7 s proof clip found an abrupt landing and an invisible circular flood.
+- A 2.7 s motion pilot (shorter than the usual 3-5 s because the whole film is 10 s) found an abrupt landing and an invisible circular flood.
 - Full v1 defect: the flood did not animate because GSAP did not interpolate a `clip-path: circle()` string. Fixed by tweening the radius as a CSS variable. v2 rendered; owner did not approve.
 - v3 (owner creative notes): original sticker SVGs, OFL fonts, a phone UI with one real cause-and-effect beat (tap I'M IN -> YOU'RE IN, 3 GOING -> 4 GOING). Owner: "perfect".
 - Sound added on request; the owner disliked a repeated pop, so r2 removed it. r2 is the final film.
